@@ -7,11 +7,13 @@
 | [0001-two-sum](https://github.com/cchenji123/leetcode-solutions/tree/master/0001-two-sum) |
 | [0078-subsets](https://github.com/cchenji123/leetcode-solutions/tree/master/0078-subsets) |
 | [0354-russian-doll-envelopes](https://github.com/cchenji123/leetcode-solutions/tree/master/0354-russian-doll-envelopes) |
+| [0740-delete-and-earn](https://github.com/cchenji123/leetcode-solutions/tree/master/0740-delete-and-earn) |
 | [2097-valid-arrangement-of-pairs](https://github.com/cchenji123/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/cchenji123/leetcode-solutions/tree/master/0001-two-sum) |
+| [0740-delete-and-earn](https://github.com/cchenji123/leetcode-solutions/tree/master/0740-delete-and-earn) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -40,6 +42,7 @@
 |  |
 | ------- |
 | [0354-russian-doll-envelopes](https://github.com/cchenji123/leetcode-solutions/tree/master/0354-russian-doll-envelopes) |
+| [0740-delete-and-earn](https://github.com/cchenji123/leetcode-solutions/tree/master/0740-delete-and-earn) |
 ## Sorting
 |  |
 | ------- |
