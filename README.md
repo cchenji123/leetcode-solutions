@@ -59,4 +59,12 @@
 |  |
 | ------- |
 | [0078-subsets](https://github.com/cchenji123/leetcode-solutions/tree/master/0078-subsets) |
+## Math
+|  |
+| ------- |
+| [1401-circle-and-rectangle-overlapping](https://github.com/cchenji123/leetcode-solutions/tree/master/1401-circle-and-rectangle-overlapping) |
+## Geometry
+|  |
+| ------- |
+| [1401-circle-and-rectangle-overlapping](https://github.com/cchenji123/leetcode-solutions/tree/master/1401-circle-and-rectangle-overlapping) |
 <!---LeetCode Topics End-->
