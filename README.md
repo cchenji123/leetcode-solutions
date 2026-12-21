@@ -41,6 +41,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0032-longest-valid-parentheses](https://github.com/cchenji123/leetcode-solutions/tree/master/0032-longest-valid-parentheses) |
 | [0354-russian-doll-envelopes](https://github.com/cchenji123/leetcode-solutions/tree/master/0354-russian-doll-envelopes) |
 | [0740-delete-and-earn](https://github.com/cchenji123/leetcode-solutions/tree/master/0740-delete-and-earn) |
 ## Sorting
@@ -67,4 +68,16 @@
 |  |
 | ------- |
 | [1401-circle-and-rectangle-overlapping](https://github.com/cchenji123/leetcode-solutions/tree/master/1401-circle-and-rectangle-overlapping) |
+## String
+|  |
+| ------- |
+| [0032-longest-valid-parentheses](https://github.com/cchenji123/leetcode-solutions/tree/master/0032-longest-valid-parentheses) |
+## Stack
+|  |
+| ------- |
+| [0032-longest-valid-parentheses](https://github.com/cchenji123/leetcode-solutions/tree/master/0032-longest-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0032-longest-valid-parentheses](https://github.com/cchenji123/leetcode-solutions/tree/master/0032-longest-valid-parentheses) |
 <!---LeetCode Topics End-->
