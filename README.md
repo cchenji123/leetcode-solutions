@@ -8,6 +8,7 @@
 | [0078-subsets](https://github.com/cchenji123/leetcode-solutions/tree/master/0078-subsets) |
 | [0354-russian-doll-envelopes](https://github.com/cchenji123/leetcode-solutions/tree/master/0354-russian-doll-envelopes) |
 | [0740-delete-and-earn](https://github.com/cchenji123/leetcode-solutions/tree/master/0740-delete-and-earn) |
+| [0930-binary-subarrays-with-sum](https://github.com/cchenji123/leetcode-solutions/tree/master/0930-binary-subarrays-with-sum) |
 | [2097-valid-arrangement-of-pairs](https://github.com/cchenji123/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [3524-find-x-value-of-array-i](https://github.com/cchenji123/leetcode-solutions/tree/master/3524-find-x-value-of-array-i) |
 ## Hash Table
@@ -15,6 +16,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/cchenji123/leetcode-solutions/tree/master/0001-two-sum) |
 | [0740-delete-and-earn](https://github.com/cchenji123/leetcode-solutions/tree/master/0740-delete-and-earn) |
+| [0930-binary-subarrays-with-sum](https://github.com/cchenji123/leetcode-solutions/tree/master/0930-binary-subarrays-with-sum) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -83,4 +85,12 @@
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/cchenji123/leetcode-solutions/tree/master/0032-longest-valid-parentheses) |
+## Sliding Window
+|  |
+| ------- |
+| [0930-binary-subarrays-with-sum](https://github.com/cchenji123/leetcode-solutions/tree/master/0930-binary-subarrays-with-sum) |
+## Prefix Sum
+|  |
+| ------- |
+| [0930-binary-subarrays-with-sum](https://github.com/cchenji123/leetcode-solutions/tree/master/0930-binary-subarrays-with-sum) |
 <!---LeetCode Topics End-->
