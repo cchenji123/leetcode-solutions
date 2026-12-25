@@ -9,6 +9,7 @@
 | [0354-russian-doll-envelopes](https://github.com/cchenji123/leetcode-solutions/tree/master/0354-russian-doll-envelopes) |
 | [0740-delete-and-earn](https://github.com/cchenji123/leetcode-solutions/tree/master/0740-delete-and-earn) |
 | [0930-binary-subarrays-with-sum](https://github.com/cchenji123/leetcode-solutions/tree/master/0930-binary-subarrays-with-sum) |
+| [0983-minimum-cost-for-tickets](https://github.com/cchenji123/leetcode-solutions/tree/master/0983-minimum-cost-for-tickets) |
 | [1872-stone-game-viii](https://github.com/cchenji123/leetcode-solutions/tree/master/1872-stone-game-viii) |
 | [2097-valid-arrangement-of-pairs](https://github.com/cchenji123/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [3524-find-x-value-of-array-i](https://github.com/cchenji123/leetcode-solutions/tree/master/3524-find-x-value-of-array-i) |
@@ -49,6 +50,7 @@
 | [0032-longest-valid-parentheses](https://github.com/cchenji123/leetcode-solutions/tree/master/0032-longest-valid-parentheses) |
 | [0354-russian-doll-envelopes](https://github.com/cchenji123/leetcode-solutions/tree/master/0354-russian-doll-envelopes) |
 | [0740-delete-and-earn](https://github.com/cchenji123/leetcode-solutions/tree/master/0740-delete-and-earn) |
+| [0983-minimum-cost-for-tickets](https://github.com/cchenji123/leetcode-solutions/tree/master/0983-minimum-cost-for-tickets) |
 | [1872-stone-game-viii](https://github.com/cchenji123/leetcode-solutions/tree/master/1872-stone-game-viii) |
 | [3524-find-x-value-of-array-i](https://github.com/cchenji123/leetcode-solutions/tree/master/3524-find-x-value-of-array-i) |
 ## Sorting
