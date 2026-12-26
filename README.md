@@ -83,6 +83,7 @@
 ## String
 |  |
 | ------- |
+| [0006-zigzag-conversion](https://github.com/cchenji123/leetcode-solutions/tree/master/0006-zigzag-conversion) |
 | [0032-longest-valid-parentheses](https://github.com/cchenji123/leetcode-solutions/tree/master/0032-longest-valid-parentheses) |
 ## Stack
 |  |
