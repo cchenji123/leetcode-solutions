@@ -10,6 +10,7 @@
 | [0740-delete-and-earn](https://github.com/cchenji123/leetcode-solutions/tree/master/0740-delete-and-earn) |
 | [0930-binary-subarrays-with-sum](https://github.com/cchenji123/leetcode-solutions/tree/master/0930-binary-subarrays-with-sum) |
 | [0983-minimum-cost-for-tickets](https://github.com/cchenji123/leetcode-solutions/tree/master/0983-minimum-cost-for-tickets) |
+| [1626-best-team-with-no-conflicts](https://github.com/cchenji123/leetcode-solutions/tree/master/1626-best-team-with-no-conflicts) |
 | [1872-stone-game-viii](https://github.com/cchenji123/leetcode-solutions/tree/master/1872-stone-game-viii) |
 | [2097-valid-arrangement-of-pairs](https://github.com/cchenji123/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [3524-find-x-value-of-array-i](https://github.com/cchenji123/leetcode-solutions/tree/master/3524-find-x-value-of-array-i) |
@@ -51,17 +52,20 @@
 | [0354-russian-doll-envelopes](https://github.com/cchenji123/leetcode-solutions/tree/master/0354-russian-doll-envelopes) |
 | [0740-delete-and-earn](https://github.com/cchenji123/leetcode-solutions/tree/master/0740-delete-and-earn) |
 | [0983-minimum-cost-for-tickets](https://github.com/cchenji123/leetcode-solutions/tree/master/0983-minimum-cost-for-tickets) |
+| [1626-best-team-with-no-conflicts](https://github.com/cchenji123/leetcode-solutions/tree/master/1626-best-team-with-no-conflicts) |
 | [1872-stone-game-viii](https://github.com/cchenji123/leetcode-solutions/tree/master/1872-stone-game-viii) |
 | [3524-find-x-value-of-array-i](https://github.com/cchenji123/leetcode-solutions/tree/master/3524-find-x-value-of-array-i) |
 ## Sorting
 |  |
 | ------- |
 | [0354-russian-doll-envelopes](https://github.com/cchenji123/leetcode-solutions/tree/master/0354-russian-doll-envelopes) |
+| [1626-best-team-with-no-conflicts](https://github.com/cchenji123/leetcode-solutions/tree/master/1626-best-team-with-no-conflicts) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/cchenji123/leetcode-solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
 | [0354-russian-doll-envelopes](https://github.com/cchenji123/leetcode-solutions/tree/master/0354-russian-doll-envelopes) |
+| [1626-best-team-with-no-conflicts](https://github.com/cchenji123/leetcode-solutions/tree/master/1626-best-team-with-no-conflicts) |
 ## Backtracking
 |  |
 | ------- |
