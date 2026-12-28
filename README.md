@@ -15,6 +15,7 @@
 | [2097-valid-arrangement-of-pairs](https://github.com/cchenji123/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [3524-find-x-value-of-array-i](https://github.com/cchenji123/leetcode-solutions/tree/master/3524-find-x-value-of-array-i) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/cchenji123/leetcode-solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/cchenji123/leetcode-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -106,6 +107,7 @@
 | ------- |
 | [0930-binary-subarrays-with-sum](https://github.com/cchenji123/leetcode-solutions/tree/master/0930-binary-subarrays-with-sum) |
 | [1872-stone-game-viii](https://github.com/cchenji123/leetcode-solutions/tree/master/1872-stone-game-viii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/cchenji123/leetcode-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Minimax
 |  |
 | ------- |
