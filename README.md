@@ -10,6 +10,7 @@
 | [0740-delete-and-earn](https://github.com/cchenji123/leetcode-solutions/tree/master/0740-delete-and-earn) |
 | [0930-binary-subarrays-with-sum](https://github.com/cchenji123/leetcode-solutions/tree/master/0930-binary-subarrays-with-sum) |
 | [0983-minimum-cost-for-tickets](https://github.com/cchenji123/leetcode-solutions/tree/master/0983-minimum-cost-for-tickets) |
+| [1590-make-sum-divisible-by-p](https://github.com/cchenji123/leetcode-solutions/tree/master/1590-make-sum-divisible-by-p) |
 | [1626-best-team-with-no-conflicts](https://github.com/cchenji123/leetcode-solutions/tree/master/1626-best-team-with-no-conflicts) |
 | [1872-stone-game-viii](https://github.com/cchenji123/leetcode-solutions/tree/master/1872-stone-game-viii) |
 | [2097-valid-arrangement-of-pairs](https://github.com/cchenji123/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
@@ -22,6 +23,7 @@
 | [0001-two-sum](https://github.com/cchenji123/leetcode-solutions/tree/master/0001-two-sum) |
 | [0740-delete-and-earn](https://github.com/cchenji123/leetcode-solutions/tree/master/0740-delete-and-earn) |
 | [0930-binary-subarrays-with-sum](https://github.com/cchenji123/leetcode-solutions/tree/master/0930-binary-subarrays-with-sum) |
+| [1590-make-sum-divisible-by-p](https://github.com/cchenji123/leetcode-solutions/tree/master/1590-make-sum-divisible-by-p) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -106,6 +108,7 @@
 |  |
 | ------- |
 | [0930-binary-subarrays-with-sum](https://github.com/cchenji123/leetcode-solutions/tree/master/0930-binary-subarrays-with-sum) |
+| [1590-make-sum-divisible-by-p](https://github.com/cchenji123/leetcode-solutions/tree/master/1590-make-sum-divisible-by-p) |
 | [1872-stone-game-viii](https://github.com/cchenji123/leetcode-solutions/tree/master/1872-stone-game-viii) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/cchenji123/leetcode-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Minimax
