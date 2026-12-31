@@ -9,6 +9,7 @@
 | [0354-russian-doll-envelopes](https://github.com/cchenji123/leetcode-solutions/tree/master/0354-russian-doll-envelopes) |
 | [0740-delete-and-earn](https://github.com/cchenji123/leetcode-solutions/tree/master/0740-delete-and-earn) |
 | [0930-binary-subarrays-with-sum](https://github.com/cchenji123/leetcode-solutions/tree/master/0930-binary-subarrays-with-sum) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/cchenji123/leetcode-solutions/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0983-minimum-cost-for-tickets](https://github.com/cchenji123/leetcode-solutions/tree/master/0983-minimum-cost-for-tickets) |
 | [1590-make-sum-divisible-by-p](https://github.com/cchenji123/leetcode-solutions/tree/master/1590-make-sum-divisible-by-p) |
 | [1626-best-team-with-no-conflicts](https://github.com/cchenji123/leetcode-solutions/tree/master/1626-best-team-with-no-conflicts) |
@@ -24,6 +25,7 @@
 | [0001-two-sum](https://github.com/cchenji123/leetcode-solutions/tree/master/0001-two-sum) |
 | [0740-delete-and-earn](https://github.com/cchenji123/leetcode-solutions/tree/master/0740-delete-and-earn) |
 | [0930-binary-subarrays-with-sum](https://github.com/cchenji123/leetcode-solutions/tree/master/0930-binary-subarrays-with-sum) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/cchenji123/leetcode-solutions/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1590-make-sum-divisible-by-p](https://github.com/cchenji123/leetcode-solutions/tree/master/1590-make-sum-divisible-by-p) |
 | [4067-longest-subarray-with-restricted-pair-sums](https://github.com/cchenji123/leetcode-solutions/tree/master/4067-longest-subarray-with-restricted-pair-sums) |
 ## Depth-First Search
@@ -111,6 +113,7 @@
 |  |
 | ------- |
 | [0930-binary-subarrays-with-sum](https://github.com/cchenji123/leetcode-solutions/tree/master/0930-binary-subarrays-with-sum) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/cchenji123/leetcode-solutions/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1590-make-sum-divisible-by-p](https://github.com/cchenji123/leetcode-solutions/tree/master/1590-make-sum-divisible-by-p) |
 | [1872-stone-game-viii](https://github.com/cchenji123/leetcode-solutions/tree/master/1872-stone-game-viii) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/cchenji123/leetcode-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
